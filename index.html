@@ -23,6 +23,7 @@ video{display:block;width:100%;max-height:660px;background:#000}.video-caption{p
 .contact{text-align:center;padding:36px 20px;margin:24px 0 55px;background:linear-gradient(130deg,#24101e,#39162c);border:1px solid #ff4fa355;border-radius:22px;scroll-margin-top:100px}
 .contact h2{margin:0 0 10px}.contact p{color:var(--soft);line-height:1.6}.cta{display:inline-block;background:var(--pink);border:1px solid var(--pink);border-radius:999px;color:#210b18;text-decoration:none;font-weight:bold;padding:14px 22px;margin-top:8px}
 .live-box{padding:28px;border:1px dashed #ff4fa366;border-radius:18px;background:#171019;color:var(--soft);line-height:1.7}.live-box strong{color:var(--pink)}
+.member-lock{padding:28px;border:1px solid #ff4fa355;border-radius:18px;background:linear-gradient(145deg,#21101d,#100c13);text-align:center;color:var(--soft)}.member-lock strong{display:block;color:var(--pink);font-size:18px;margin-bottom:8px}.member-lock p{font-size:13px;line-height:1.6;margin:0 auto 16px;max-width:560px}.member-lock button{border:0;border-radius:99px;padding:12px 18px;background:var(--pink);color:#210b18;font-weight:bold;cursor:pointer}.member-content[hidden],.member-lock[hidden]{display:none}.member-status{margin:16px auto 0;padding:10px 14px;max-width:620px;border:1px solid #ff4fa366;border-radius:12px;color:var(--soft);font-size:13px;line-height:1.5}
 footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f8b;font-size:12px}
 .gate{position:fixed;inset:0;z-index:10;background:#070509f5;display:flex;align-items:center;justify-content:center;padding:20px}
 .gate-box{width:min(460px,100%);text-align:center;padding:30px 24px;border:1px solid #ff4fa366;border-radius:22px;background:linear-gradient(145deg,#21101d,#100c13);box-shadow:0 25px 90px #000}
@@ -55,7 +56,7 @@ footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f
  <div class="brand">ITS ANGGI <span>EXCLUSIVE</span></div>
  <div class="menu">
   <a href="#kontak">HUBUNGI ADMIN</a>
-  <button type="button" id="openAccount">LOGIN</button>
+  <button type="button" id="openAccount">LOGIN DEMO</button>
   <a href="#foto-privasi">FOTO PRIVASI</a>
   <a href="#video-privasi">VIDEO PRIVASI</a>
   <a href="#live-saya">LIVE SAYA</a>
@@ -66,23 +67,27 @@ footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f
   <div class="tag">PRIVATE • EXCLUSIVE • 18+</div>
   <h1>ITS ANGGI <span>EXCLUSIVE</span></h1>
   <p>Open vcs &amp; Member VIP ya syang 🥰😘</p>
-  <div class="pill">KHUSUS PENGUNJUNG 18+</div>
+  <div class="pill">KHUSUS PENGUNJUNG 18+ · LOGIN DEMO</div>
+  <p class="member-status" id="memberStatus" aria-live="polite" hidden>Demo tampilan: kunci ini tidak mengamankan file media yang dihosting.</p>
  </section>
  <section class="section" id="video-privasi">
   <h2>Video Privasi</h2><p class="sub">Video pilihan dari koleksi Anggi.</p>
-  <div class="video-card"><video controls playsinline preload="metadata"><source src="media/video-anggi.mp4" type="video/mp4">Browser kamu tidak mendukung pemutar video.</video><div class="video-caption">ITS ANGGI EXCLUSIVE · Video utama</div></div>
+  <div class="member-lock"><strong>🔒 Video terkunci</strong><p>Masuk dengan formulir demo untuk melihat tampilan konten.</p><button type="button" class="unlock-prompt">LOGIN DEMO UNTUK MELIHAT</button></div>
+  <div class="member-content" hidden><div class="video-card"><video controls playsinline preload="metadata"><source src="media/video-anggi.mp4" type="video/mp4">Browser kamu tidak mendukung pemutar video.</video><div class="video-caption">ITS ANGGI EXCLUSIVE · Video utama</div></div></div>
  </section>
  <section class="section" id="foto-privasi">
   <h2>Foto Privasi</h2><p class="sub">Koleksi foto eksklusif.</p>
-  <div class="gallery">
+  <div class="member-lock"><strong>🔒 Foto terkunci</strong><p>Masuk dengan formulir demo untuk melihat tampilan konten.</p><button type="button" class="unlock-prompt">LOGIN DEMO UNTUK MELIHAT</button></div>
+  <div class="member-content" hidden><div class="gallery">
    <div class="photo"><img src="media/foto-1.jpg" alt="Galeri foto Anggi 1" loading="lazy"><div class="caption">Anggi · Foto 01</div></div>
    <div class="photo"><img src="media/foto-2.jpg" alt="Galeri foto Anggi 2" loading="lazy"><div class="caption">Anggi · Foto 02</div></div>
    <div class="photo"><img src="media/foto-3.jpg" alt="Galeri foto Anggi 3" loading="lazy"><div class="caption">Anggi · Foto 03</div></div>
-  </div>
+  </div></div>
  </section>
  <section class="section" id="live-saya">
   <h2>Live Saya</h2><p class="sub">Informasi jadwal live akan diumumkan melalui admin.</p>
-  <div class="live-box"><strong>Belum ada live yang sedang berlangsung.</strong><br>Hubungi admin untuk menanyakan jadwal dan informasi akses.</div>
+  <div class="member-lock"><strong>🔒 Live terkunci</strong><p>Masuk dengan formulir demo untuk melihat tampilan konten.</p><button type="button" class="unlock-prompt">LOGIN DEMO UNTUK MELIHAT</button></div>
+  <div class="member-content" hidden><div class="live-box"><strong>Belum ada live yang sedang berlangsung.</strong><br>Hubungi admin untuk menanyakan jadwal dan informasi akses.</div></div>
  </section>
  <section class="contact" id="kontak">
   <h2>Hubungi Admin</h2>
@@ -90,25 +95,25 @@ footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f
   <a class="cta" href="https://wa.me/6288706045584?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20akses%20ITS%20ANGGI%20EXCLUSIVE." target="_blank" rel="noopener">HUBUNGI ADMIN VIA WHATSAPP</a>
  </section>
 </main>
-<footer>ITS ANGGI EXCLUSIVE · 18+ · Konten pribadi</footer>
+<footer>ITS ANGGI EXCLUSIVE · 18+ · Konten pribadi · LOGIN DEMO (tidak mengamankan file)</footer>
 <dialog class="account-dialog" id="accountDialog" aria-labelledby="accountTitle">
  <div class="account-inner">
-  <div class="dialog-top"><h2 id="accountTitle">Akun Member</h2><button class="close-dialog" type="button" id="closeAccount" aria-label="Tutup">&times;</button></div>
-  <p class="account-note">Tampilan login dan daftar akun ini belum terhubung ke sistem akun. Jangan masukkan kata sandi asli atau informasi sensitif.</p>
+  <div class="dialog-top"><h2 id="accountTitle">Akun Member (Demo)</h2><button class="close-dialog" type="button" id="closeAccount" aria-label="Tutup">&times;</button></div>
+  <p class="account-note">Ini hanya simulasi tampilan. Formulir tidak memverifikasi akun dan tidak melindungi file foto/video dari akses langsung. Jangan gunakan kata sandi asli.</p>
   <div class="tabs" role="tablist" aria-label="Pilih login atau daftar">
-   <button type="button" role="tab" id="loginTab" aria-selected="true" aria-controls="loginForm">LOGIN</button>
-   <button type="button" role="tab" id="registerTab" aria-selected="false" aria-controls="registerForm">DAFTAR AKUN</button>
+   <button type="button" role="tab" id="loginTab" aria-selected="true" aria-controls="loginForm">LOGIN DEMO</button>
+   <button type="button" role="tab" id="registerTab" aria-selected="false" aria-controls="registerForm">DAFTAR DEMO</button>
   </div>
   <form class="account-form" id="loginForm" aria-labelledby="loginTab">
    <label for="loginEmail">Email</label><input id="loginEmail" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
-   <label for="loginPassword">Kata sandi</label><input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required>
-   <button class="submit-account" type="submit">LOGIN</button><p class="form-status" aria-live="polite"></p>
+   <label for="loginPassword">Kata sandi demo</label><input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Masukkan sembarang kata sandi demo" required>
+   <button class="submit-account" type="submit">BUKA AKSES DEMO</button><p class="form-status" aria-live="polite"></p>
   </form>
   <form class="account-form" id="registerForm" aria-labelledby="registerTab" hidden>
    <label for="registerName">Nama</label><input id="registerName" name="name" type="text" autocomplete="name" placeholder="Nama kamu" required>
    <label for="registerEmail">Email</label><input id="registerEmail" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
-   <label for="registerPassword">Buat kata sandi</label><input id="registerPassword" name="password" type="password" autocomplete="new-password" placeholder="Buat kata sandi" required>
-   <button class="submit-account" type="submit">DAFTAR AKUN</button><p class="form-status" aria-live="polite"></p>
+   <label for="registerPassword">Kata sandi demo</label><input id="registerPassword" name="password" type="password" autocomplete="new-password" placeholder="Sembarang kata sandi demo" required>
+   <button class="submit-account" type="submit">BUKA AKSES DEMO</button><p class="form-status" aria-live="polite"></p>
   </form>
  </div>
 </dialog>
@@ -117,12 +122,26 @@ function enterSite(){sessionStorage.setItem('anggi18','yes');document.getElement
 function leaveSite(){document.getElementById('gateTitle').textContent='Akses tidak diizinkan';document.querySelector('.gate-box p').textContent='Silakan tutup halaman ini. Website ini hanya untuk pengunjung berusia 18 tahun ke atas.';document.querySelector('.gate-actions').style.display='none'}
 if(sessionStorage.getItem('anggi18')==='yes'){document.getElementById('ageGate').style.display='none';document.body.classList.remove('locked')}
 const accountDialog=document.getElementById('accountDialog');
-document.getElementById('openAccount').addEventListener('click',()=>accountDialog.showModal());
+const openAccount=document.getElementById('openAccount');
+function setDemoMember(isLoggedIn){
+ sessionStorage.setItem('anggiDemoMember',isLoggedIn?'yes':'no');
+ document.querySelectorAll('.member-content').forEach(content=>content.hidden=!isLoggedIn);
+ document.querySelectorAll('.member-lock').forEach(lock=>lock.hidden=isLoggedIn);
+ openAccount.textContent=isLoggedIn?'KELUAR DEMO':'LOGIN DEMO';
+ document.getElementById('memberStatus').hidden=false;
+ document.getElementById('memberStatus').textContent=isLoggedIn?'Login demo berhasil. Konten terlihat untuk tampilan ini saja; file media tetap tidak terlindungi.':'Kamu telah keluar dari sesi demo. File media tetap tidak terlindungi oleh kunci ini.';
+}
+const demoLoggedIn=sessionStorage.getItem('anggiDemoMember')==='yes';
+document.querySelectorAll('.member-content').forEach(content=>content.hidden=!demoLoggedIn);
+document.querySelectorAll('.member-lock').forEach(lock=>lock.hidden=demoLoggedIn);
+openAccount.textContent=demoLoggedIn?'KELUAR DEMO':'LOGIN DEMO';
+openAccount.addEventListener('click',()=>{if(sessionStorage.getItem('anggiDemoMember')==='yes'){setDemoMember(false)}else{accountDialog.showModal()}});
+document.querySelectorAll('.unlock-prompt').forEach(button=>button.addEventListener('click',()=>accountDialog.showModal()));
 document.getElementById('closeAccount').addEventListener('click',()=>accountDialog.close());
 const loginTab=document.getElementById('loginTab');const registerTab=document.getElementById('registerTab');
 function showAccountForm(register){loginTab.setAttribute('aria-selected',String(!register));registerTab.setAttribute('aria-selected',String(register));document.getElementById('loginForm').hidden=register;document.getElementById('registerForm').hidden=!register}
 loginTab.addEventListener('click',()=>showAccountForm(false));registerTab.addEventListener('click',()=>showAccountForm(true));
-document.querySelectorAll('.account-form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();form.querySelector('.form-status').textContent='Sistem akun belum tersedia. Silakan hubungi admin melalui WhatsApp.';form.reset()}));
+document.querySelectorAll('.account-form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();setDemoMember(true);form.reset();accountDialog.close()}));
 </script>
 </body>
 </html>
