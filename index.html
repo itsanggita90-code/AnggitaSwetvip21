@@ -9,30 +9,33 @@
 :root{--bg:#09070b;--panel:#171019;--pink:#ff4fa3;--soft:#f7d8e8;--muted:#bca9b6}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#492039 0,transparent 48%),var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
 body.locked{overflow:hidden}.wrap{width:min(1100px,92%);margin:auto}
-header{padding:22px 0;border-bottom:1px solid #ffffff18;background:#09070bdc;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:19px;font-weight:900;letter-spacing:1.5px}.brand span{color:var(--pink)}
-nav a,.cta{color:#fff;text-decoration:none;border:1px solid #ff4fa366;border-radius:999px;padding:11px 17px;font-weight:bold;font-size:13px}
+header{padding:16px 0;border-bottom:1px solid #ffffff18;background:#09070bdc;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:19px;font-weight:900;letter-spacing:1.5px;white-space:nowrap}.brand span{color:var(--pink)}
+.menu{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}.menu a,.menu button{color:#fff;text-decoration:none;background:transparent;border:1px solid #ff4fa366;border-radius:999px;padding:10px 13px;font-weight:bold;font-size:12px;cursor:pointer}.menu a:hover,.menu button:hover{background:#ff4fa31c;border-color:var(--pink)}
 .hero{text-align:center;padding:68px 0 42px}.tag{color:var(--pink);font-size:11px;letter-spacing:4px;font-weight:bold}
 h1{font-size:clamp(36px,7vw,68px);margin:14px 0 12px;letter-spacing:1px}h1 span{color:var(--pink)}
 .hero p{color:var(--soft);font-size:clamp(15px,2vw,18px);margin:0 auto;max-width:620px;line-height:1.65}
 .pill{display:inline-block;margin-top:19px;border:1px solid #ff4fa366;color:#ffd8ea;border-radius:99px;padding:8px 13px;font-size:12px}
-.section{padding:24px 0 38px}.section h2{font-size:24px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.section{padding:24px 0 38px;scroll-margin-top:100px}.section h2{font-size:24px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
 .video-card,.photo{background:var(--panel);border:1px solid #ffffff1b;border-radius:18px;overflow:hidden;box-shadow:0 14px 35px #0005}
 video{display:block;width:100%;max-height:660px;background:#000}.video-caption{padding:14px 16px;color:#f7d8e8;font-size:14px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.photo img{display:block;width:100%;height:390px;object-fit:cover}
-.caption{padding:12px 14px;color:var(--soft);font-size:13px}
-.contact{text-align:center;padding:36px 20px;margin:24px 0 55px;background:linear-gradient(130deg,#24101e,#39162c);border:1px solid #ff4fa355;border-radius:22px}
-.contact h2{margin:0 0 10px}.contact p{color:var(--soft);line-height:1.6}.cta{display:inline-block;background:var(--pink);border-color:var(--pink);color:#210b18;padding:14px 22px;margin-top:8px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo img{display:block;width:100%;height:390px;object-fit:cover}.caption{padding:12px 14px;color:var(--soft);font-size:13px}
+.contact{text-align:center;padding:36px 20px;margin:24px 0 55px;background:linear-gradient(130deg,#24101e,#39162c);border:1px solid #ff4fa355;border-radius:22px;scroll-margin-top:100px}
+.contact h2{margin:0 0 10px}.contact p{color:var(--soft);line-height:1.6}.cta{display:inline-block;background:var(--pink);border:1px solid var(--pink);border-radius:999px;color:#210b18;text-decoration:none;font-weight:bold;padding:14px 22px;margin-top:8px}
+.live-box{padding:28px;border:1px dashed #ff4fa366;border-radius:18px;background:#171019;color:var(--soft);line-height:1.7}.live-box strong{color:var(--pink)}
 footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f8b;font-size:12px}
 .gate{position:fixed;inset:0;z-index:10;background:#070509f5;display:flex;align-items:center;justify-content:center;padding:20px}
 .gate-box{width:min(460px,100%);text-align:center;padding:30px 24px;border:1px solid #ff4fa366;border-radius:22px;background:linear-gradient(145deg,#21101d,#100c13);box-shadow:0 25px 90px #000}
 .age{font-size:46px;font-weight:900;color:var(--pink);margin-bottom:5px}.gate h2{margin:5px 0 12px}.gate p{font-size:14px;color:var(--soft);line-height:1.65}
-.gate-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-.gate button{cursor:pointer;border:0;border-radius:99px;padding:13px 19px;font-weight:bold}.yes{background:var(--pink);color:#210b18}.no{background:#352b36;color:white}
+.gate-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}.gate button{cursor:pointer;border:0;border-radius:99px;padding:13px 19px;font-weight:bold}.yes{background:var(--pink);color:#210b18}.no{background:#352b36;color:white}
 .small{font-size:11px!important;color:#a996a3!important;margin-top:16px}
-@media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.photo img{height:300px}.hero{padding:54px 0 32px}}
-@media(max-width:440px){.gallery{grid-template-columns:1fr}.photo img{height:auto;max-height:520px;object-fit:contain;background:#050407}.brand{font-size:15px}}
+.account-dialog{width:min(440px,calc(100% - 28px));padding:0;border:1px solid #ff4fa366;border-radius:22px;background:linear-gradient(145deg,#21101d,#100c13);color:#fff;box-shadow:0 25px 90px #000}
+.account-dialog::backdrop{background:#070509dc;backdrop-filter:blur(5px)}.account-inner{padding:26px}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.dialog-top h2{margin:0;font-size:24px}.close-dialog{background:transparent;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.account-note{color:var(--soft);font-size:12px;line-height:1.55;padding:11px 12px;background:#ff4fa315;border:1px solid #ff4fa344;border-radius:12px;margin:17px 0}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}.tabs button{padding:11px;border:1px solid #ffffff22;border-radius:10px;background:#171019;color:var(--soft);font-weight:bold;cursor:pointer}.tabs button[aria-selected="true"]{background:var(--pink);border-color:var(--pink);color:#210b18}
+.account-form{display:grid;gap:13px}.account-form label{display:grid;gap:7px;color:var(--soft);font-size:13px;font-weight:bold}.account-form input{width:100%;padding:12px;border:1px solid #ffffff2a;border-radius:10px;background:#0d0a10;color:white;font:inherit}.account-form input:focus{outline:2px solid var(--pink);outline-offset:1px}.submit-account{padding:13px;border:0;border-radius:999px;background:var(--pink);color:#210b18;font-weight:bold;cursor:pointer}.form-status{min-height:18px;color:var(--soft);font-size:12px;line-height:1.5;margin:0}.account-form[hidden]{display:none}
+@media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.photo img{height:300px}.hero{padding:54px 0 32px}nav{align-items:flex-start;flex-direction:column}.menu{justify-content:flex-start}.menu a,.menu button{padding:9px 11px;font-size:11px}}
+@media(max-width:440px){.gallery{grid-template-columns:1fr}.photo img{height:auto;max-height:520px;object-fit:contain;background:#050407}.brand{font-size:15px}.menu{gap:6px}.menu a,.menu button{font-size:10px;padding:8px 9px}}
 </style>
 </head>
 <body class="locked">
@@ -48,7 +51,16 @@ footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f
   <p class="small">Pemeriksaan usia ini berbasis pernyataan pengunjung, bukan verifikasi identitas.</p>
  </div>
 </div>
-<header><div class="wrap"><nav><div class="brand">ITS ANGGI <span>EXCLUSIVE</span></div><a href="#kontak">Hubungi Admin</a></nav></div></header>
+<header><div class="wrap"><nav aria-label="Menu utama">
+ <div class="brand">ITS ANGGI <span>EXCLUSIVE</span></div>
+ <div class="menu">
+  <a href="#kontak">HUBUNGI ADMIN</a>
+  <button type="button" id="openAccount">LOGIN</button>
+  <a href="#foto-privasi">FOTO PRIVASI</a>
+  <a href="#video-privasi">VIDEO PRIVASI</a>
+  <a href="#live-saya">LIVE SAYA</a>
+ </div>
+</nav></div></header>
 <main class="wrap">
  <section class="hero">
   <div class="tag">PRIVATE • EXCLUSIVE • 18+</div>
@@ -56,29 +68,61 @@ footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f
   <p>Open vcs &amp; Member VIP ya syang 🥰😘</p>
   <div class="pill">KHUSUS PENGUNJUNG 18+</div>
  </section>
- <section class="section" id="video">
-  <h2>Video Exclusive</h2><p class="sub">Video pilihan dari koleksi Anggi.</p>
+ <section class="section" id="video-privasi">
+  <h2>Video Privasi</h2><p class="sub">Video pilihan dari koleksi Anggi.</p>
   <div class="video-card"><video controls playsinline preload="metadata"><source src="media/video-anggi.mp4" type="video/mp4">Browser kamu tidak mendukung pemutar video.</video><div class="video-caption">ITS ANGGI EXCLUSIVE · Video utama</div></div>
  </section>
- <section class="section" id="foto">
-  <h2>Galeri Foto</h2><p class="sub">Koleksi foto eksklusif.</p>
+ <section class="section" id="foto-privasi">
+  <h2>Foto Privasi</h2><p class="sub">Koleksi foto eksklusif.</p>
   <div class="gallery">
    <div class="photo"><img src="media/foto-1.jpg" alt="Galeri foto Anggi 1" loading="lazy"><div class="caption">Anggi · Foto 01</div></div>
    <div class="photo"><img src="media/foto-2.jpg" alt="Galeri foto Anggi 2" loading="lazy"><div class="caption">Anggi · Foto 02</div></div>
    <div class="photo"><img src="media/foto-3.jpg" alt="Galeri foto Anggi 3" loading="lazy"><div class="caption">Anggi · Foto 03</div></div>
   </div>
  </section>
+ <section class="section" id="live-saya">
+  <h2>Live Saya</h2><p class="sub">Informasi jadwal live akan diumumkan melalui admin.</p>
+  <div class="live-box"><strong>Belum ada live yang sedang berlangsung.</strong><br>Hubungi admin untuk menanyakan jadwal dan informasi akses.</div>
+ </section>
  <section class="contact" id="kontak">
-  <h2>Login &amp; Member VIP</h2>
+  <h2>Hubungi Admin</h2>
   <p>Untuk informasi akses dan keanggotaan, silakan hubungi admin melalui WhatsApp.</p>
   <a class="cta" href="https://wa.me/6288706045584?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20akses%20ITS%20ANGGI%20EXCLUSIVE." target="_blank" rel="noopener">HUBUNGI ADMIN VIA WHATSAPP</a>
  </section>
 </main>
 <footer>ITS ANGGI EXCLUSIVE · 18+ · Konten pribadi</footer>
+<dialog class="account-dialog" id="accountDialog" aria-labelledby="accountTitle">
+ <div class="account-inner">
+  <div class="dialog-top"><h2 id="accountTitle">Akun Member</h2><button class="close-dialog" type="button" id="closeAccount" aria-label="Tutup">&times;</button></div>
+  <p class="account-note">Tampilan login dan daftar akun ini belum terhubung ke sistem akun. Jangan masukkan kata sandi asli atau informasi sensitif.</p>
+  <div class="tabs" role="tablist" aria-label="Pilih login atau daftar">
+   <button type="button" role="tab" id="loginTab" aria-selected="true" aria-controls="loginForm">LOGIN</button>
+   <button type="button" role="tab" id="registerTab" aria-selected="false" aria-controls="registerForm">DAFTAR AKUN</button>
+  </div>
+  <form class="account-form" id="loginForm" aria-labelledby="loginTab">
+   <label for="loginEmail">Email</label><input id="loginEmail" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+   <label for="loginPassword">Kata sandi</label><input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required>
+   <button class="submit-account" type="submit">LOGIN</button><p class="form-status" aria-live="polite"></p>
+  </form>
+  <form class="account-form" id="registerForm" aria-labelledby="registerTab" hidden>
+   <label for="registerName">Nama</label><input id="registerName" name="name" type="text" autocomplete="name" placeholder="Nama kamu" required>
+   <label for="registerEmail">Email</label><input id="registerEmail" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+   <label for="registerPassword">Buat kata sandi</label><input id="registerPassword" name="password" type="password" autocomplete="new-password" placeholder="Buat kata sandi" required>
+   <button class="submit-account" type="submit">DAFTAR AKUN</button><p class="form-status" aria-live="polite"></p>
+  </form>
+ </div>
+</dialog>
 <script>
 function enterSite(){sessionStorage.setItem('anggi18','yes');document.getElementById('ageGate').style.display='none';document.body.classList.remove('locked')}
 function leaveSite(){document.getElementById('gateTitle').textContent='Akses tidak diizinkan';document.querySelector('.gate-box p').textContent='Silakan tutup halaman ini. Website ini hanya untuk pengunjung berusia 18 tahun ke atas.';document.querySelector('.gate-actions').style.display='none'}
 if(sessionStorage.getItem('anggi18')==='yes'){document.getElementById('ageGate').style.display='none';document.body.classList.remove('locked')}
+const accountDialog=document.getElementById('accountDialog');
+document.getElementById('openAccount').addEventListener('click',()=>accountDialog.showModal());
+document.getElementById('closeAccount').addEventListener('click',()=>accountDialog.close());
+const loginTab=document.getElementById('loginTab');const registerTab=document.getElementById('registerTab');
+function showAccountForm(register){loginTab.setAttribute('aria-selected',String(!register));registerTab.setAttribute('aria-selected',String(register));document.getElementById('loginForm').hidden=register;document.getElementById('registerForm').hidden=!register}
+loginTab.addEventListener('click',()=>showAccountForm(false));registerTab.addEventListener('click',()=>showAccountForm(true));
+document.querySelectorAll('.account-form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();form.querySelector('.form-status').textContent='Sistem akun belum tersedia. Silakan hubungi admin melalui WhatsApp.';form.reset()}));
 </script>
 </body>
 </html>
